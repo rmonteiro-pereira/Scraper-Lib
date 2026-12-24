@@ -24,9 +24,11 @@ extensions = [
 templates_path = ['_templates']
 exclude_patterns = []
 html_theme = 'pydata_sphinx_theme'
-# No docs/_static directory is committed; listing it only produced a warning
-# on every build.
-html_static_path = []
+html_static_path = ['_static']
+
+# The tab icon is a simple version of logo.png, whose details and letters disappear at 16 pixels.
+# The 32 px and home-screen versions are linked in _templates/layout.html.
+html_favicon = '_static/favicon.svg'
 
 # Adicione ou modifique estas opções do tema
 # The version switcher used to point at https://example.com/versions.json, a
